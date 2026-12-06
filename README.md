@@ -59,7 +59,6 @@ Python-Heart-Animation/
 │
 ├── heart.py
 ├── README.md
-├── LICENSE
 └── .gitignore
 ```
 
