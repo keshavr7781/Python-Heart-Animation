@@ -70,11 +70,4 @@ The animation includes expressions of love in English, Spanish, French, German, 
 ## 👨‍💻 Author
 
 **Keshav Singh Rawat**
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
 \<p align="center">   Made with ❤️ and Python \</p>
